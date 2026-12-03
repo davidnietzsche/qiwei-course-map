@@ -1,0 +1,1645 @@
+{
+ "title": "Course map · who teaches what",
+ "badge": "DRAFT · leads not agreed yet",
+ "deck": "AI-Ready-Teaching-Deck.html",
+ "links": [
+  {
+   "label": "Presenter console",
+   "href": "Presenter-Console.html"
+  }
+ ],
+ "clock": "12h",
+ "leads": {
+  "qiwei": {
+   "label": "Qi Wei",
+   "color": "#b86a00",
+   "bg": "#fff0d6",
+   "sub": "Jared Low"
+  },
+  "david": {
+   "label": "David",
+   "color": "#0b5fb4",
+   "bg": "#e5f0fb",
+   "sub": "David Ooi"
+  },
+  "david_tbc": {
+   "label": "David (TBC)",
+   "color": "#c62828",
+   "bg": "#fdecec",
+   "sub": "To confirm with Qi Wei",
+   "outline": true,
+   "pending": true
+  },
+  "tbc": {
+   "label": "To confirm",
+   "color": "#c62828",
+   "bg": "#fdecec",
+   "sub": "David or Qi Wei: not agreed yet",
+   "pending": true
+  },
+  "david_coaches": {
+   "label": "David + coaches",
+   "color": "#0b5fb4",
+   "bg": "#e5f0fb",
+   "sub": "Coaches help the groups"
+  },
+  "coaches_both": {
+   "label": "Coaches + both",
+   "color": "#4b5a6b",
+   "bg": "#eef2f6",
+   "sub": "David and Qi Wei walk around"
+  },
+  "coaches": {
+   "label": "Coaches",
+   "color": "#4b5a6b",
+   "bg": "#eef2f6",
+   "sub": "David and Qi Wei support"
+  },
+  "both_coaches": {
+   "label": "Both + coaches",
+   "mix": [
+    "david",
+    "qiwei"
+   ],
+   "sub": "David, Qi Wei and the coaches"
+  },
+  "both": {
+   "label": "David + Qi Wei",
+   "mix": [
+    "david",
+    "qiwei"
+   ],
+   "sub": "Both trainers"
+  }
+ },
+ "legend": [
+  "qiwei",
+  "david",
+  "both",
+  "coaches",
+  "tbc"
+ ],
+ "slideInfo": [
+  {
+   "title": "AI-Ready Organisation",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Class rules",
+   "kicker": "",
+   "pts": "Back on time · Try it, then ask · Phones and laptops on silent · Practice data only",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "By 5 pm tomorrow, you will have",
+   "kicker": "",
+   "pts": "One working AI workflow · Saved as a Skill · Shown to management",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Day 1 · Mon 7 Dec · Learn the tool on real work",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Day 2 · Tue 8 Dec · Build your own",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your trainer: Jared Low",
+   "kicker": "YOUR TEAM",
+   "pts": "Jared Low · Opening and class flow · Chapter 1 · Claude basics · Chapter 2 · Connectors and Artifacts · Day 2 · Recap quiz and closing",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your trainer: David Ooi",
+   "kicker": "YOUR TEAM",
+   "pts": "David Ooi · Data rules · Chapter 3 · Make Claude understand your job · Chapter 6 · Bring in your data · Department examples and build sprints",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your floor coaches",
+   "kicker": "",
+   "pts": "Coach 1 · Coach 2 · Coach 3",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "60-second introduction",
+   "kicker": "",
+   "pts": "Who are you? · What do you do most? · How have you used AI? · One task to get rid of",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "What you told us before the course",
+   "kicker": "",
+   "pts": "Data from everywhere · Reports take days · Checking and matching · \"What data can we upload?\"",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Claude basics and data rules",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your Claude workspace: 6 things to know",
+   "kicker": "",
+   "pts": "Chat · Projects · Artifacts · Connectors · Skills · Longer tasks",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Models and permissions",
+   "kicker": "",
+   "pts": "Model · Permissions · You decide",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your plan and your usage",
+   "kicker": "",
+   "pts": "Same plan for everyone · Two usage limits · One task, one chat",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Before we start: 3 checks",
+   "kicker": "HANDS-ON · 5 MIN",
+   "pts": "Signed in · File creation is on · Practice files ready",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "What can I upload? The traffic-light rule",
+   "kicker": "",
+   "pts": "Green: OK to use · Yellow: Only if your company allows it · Red: Never, unless policy says so",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Which colour is it?",
+   "kicker": "TRY IT · 5 MIN · IN PAIRS",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Which colour is it? Answers",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Your company's data rules",
+   "kicker": "FILL IN AFTER THE CLIENT MEETING ON 4 DEC",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Connectors and Artifacts",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Which apps can Claude connect to?",
+   "kicker": "PART 1 · CONNECTORS",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Connect Gmail and ask for a brief",
+   "kicker": "TRAINER DEMO · TEST GMAIL ACCOUNT ONLY",
+   "pts": "Connector · Schedule · You still send",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Gmail summary",
+   "kicker": "TRAINER DEMO · EXAMPLE RESULT",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "WhatsApp daily summary",
+   "kicker": "TRAINER DEMO · MADE-UP CHAT FILE",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Artifacts: things you can click",
+   "kicker": "PART 2 · ARTIFACTS",
+   "pts": "Dashboards · Small tools · Games and quizzes",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "One-prompt mini game",
+   "kicker": "HANDS-ON · 23 MIN",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Make it better in 3 messages",
+   "kicker": "",
+   "pts": "1 · Say what's wrong · 2 · Ask for one change · 3 · Test it",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Share what you made",
+   "kicker": "",
+   "pts": "Use Claude on the web or the desktop app. You can't change sharing settings on a phone. · Team plan: choose people in your company. Pro plan: choose Anyone with the link . · Send it to your coach,…",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Make Claude understand your job",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Chatbot vs AI agent: same question",
+   "kicker": "EXAMPLE · MADE-UP EMAILS",
+   "pts": "Chatbot · AI agent",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "How an agent does a job",
+   "kicker": "",
+   "pts": "Your files · Reads · Works · Delivers · You check",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "A Project is a handbook for a new colleague",
+   "kicker": "",
+   "pts": "Project instructions",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Set up your Project",
+   "kicker": "HANDS-ON · 10 MIN",
+   "pts": "Projects is on the left side of Claude. · For example, “My work assistant”. If you see Project coordinator , turn it off to make a classic Project. On a Team plan, keep it private for now. · We'll…",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Let Claude interview you",
+   "kicker": "HANDS-ON · 20 MIN",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Test it: same question, two places",
+   "kicker": "HANDS-ON · 12 MIN",
+   "pts": "1 · Outside the Project · 2 · Inside the Project · 3 · Compare",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Chapter 3 checkpoint: what you leave with",
+   "kicker": "CHECKPOINT · 12:30",
+   "pts": "1 · Your Project · 2 · One example file · 3 · A passed test",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "One case, step by step",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Handwritten cards → Excel → dashboard",
+   "kicker": "CASE A",
+   "pts": "Collect the photos · Claude reads them · One row per card · A dashboard",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Attendance cards",
+   "kicker": "CASE A · DEMO CARDS",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "One photo becomes one row",
+   "kicker": "CASE A · A REAL PRACTICE CARD",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Can't read it? Don't guess",
+   "kicker": "CASE A · TRAINER EXAMPLE",
+   "pts": "A wrong way · The right way · Then a person decides",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Challenge: can you trick Claude?",
+   "kicker": "GAME · 8 MIN",
+   "pts": "1 · Write a tricky card · 2 · Swap and snap · 3 · Score",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Two steps: read, then show",
+   "kicker": "CASE A · THE PROMPTS",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "How do you know it's right?",
+   "kicker": "",
+   "pts": "Counts match · Spot-check 3 rows · Run a second batch",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your turn: attendance cards",
+   "kicker": "HANDS-ON · 35 MIN · 02-HR",
+   "pts": "1 · Attach 12 photos · 2 · Step 1, then check · 3 · Step 2, then check · You should get",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Check your answers: batch 1",
+   "kicker": "CASE A · AFTER YOU FINISH",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Turn it into a Skill",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "A prompt is one instruction. A Skill is the SOP.",
+   "kicker": "",
+   "pts": "Without a Skill · With a Skill · Already built in",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Break down how an expert does it",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "What goes into a Skill",
+   "kicker": "",
+   "pts": "Process · Standard · Tools and files · One example",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "What a Skill file looks like",
+   "kicker": "",
+   "pts": "Name and description · Steps · Rules · Checks",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Skills you can add today",
+   "kicker": "LIVE DEMO · 8 MIN",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Found a Skill on GitHub? 6 checks first",
+   "kicker": "SAFETY · 5 MIN",
+   "pts": "1 · Who made it? · 2 · Age vs stars · 3 · Read SKILL.md · 4 · Any code? · 5 · Keys and data · 6 · Licence and issues",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Live check: prompt-master",
+   "kicker": "LIVE DEMO · 5 MIN",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Instagram Skill",
+   "kicker": "SKILLS · LIVE DEMO",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Make your attendance Skill",
+   "kicker": "HANDS-ON · 20 MIN",
+   "pts": "Type: “I want to create a skill for this. Ask me what you need to know.” · Explain it the way you'd explain it to a new colleague. Add the rules you learned today. · Save the file Claude makes.",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Test it on new cards",
+   "kicker": "HANDS-ON · 20 MIN · 02-HR",
+   "pts": "1 · Start a new chat · 2 · Attach batch 2 · 3 · Use your Skill · You should get",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Example result: attendance",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Make your Skill better",
+   "kicker": "HANDS-ON · 20 MIN",
+   "pts": "1 · Find one problem · 2 · Add one rule · 3 · Test it again",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Map what you'll build tomorrow",
+   "kicker": "HOMEWORK · 20 MIN · ON PAPER",
+   "pts": "Input · Steps · Check · Output · Who uses it",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Recap: live team quiz",
+   "kicker": "DAY 2 · 12 MIN · IN GROUPS",
+   "pts": "Work together · Score 100 · 10 questions",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Day 2 · Your group and coach",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Bring in your data",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "3 ways Claude gets your data",
+   "kicker": "",
+   "pts": "Upload the files · Connectors (MCP) · API",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Which way in? Hold up A, B or C",
+   "kicker": "GAME · IN GROUPS · 5 MIN",
+   "pts": "A · Upload · B · Connector · C · Export first",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Which way in? Answers",
+   "kicker": "ANSWERS",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "How your data gets to Claude",
+   "kicker": "",
+   "pts": "Upload · Connector · API · Claude",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Connect an app safely",
+   "kicker": "TRAINER DEMO · TEST ACCOUNT ONLY",
+   "pts": "On a Team plan, the owner must turn on the connector first. · Sign in and read what you're allowing before you accept. · Set any tool that sends, changes or deletes something to Always ask , if…",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your tools: what works now, what comes later",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "What could your team build?",
+   "kicker": "",
+   "pts": "Watch · Choose an idea · Ask a question",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Will we have enough cash?",
+   "kicker": "DEPARTMENT EXAMPLE · FINANCE",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Can we still cover every shift?",
+   "kicker": "DEPARTMENT EXAMPLE · HR",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "What if every delivery is late?",
+   "kicker": "DEPARTMENT EXAMPLE · PROCUREMENT",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Which site needs diesel first?",
+   "kicker": "DEPARTMENT EXAMPLE · SUPPLY CHAIN",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "What's the shortest way to collect these items?",
+   "kicker": "DEPARTMENT EXAMPLE · WAREHOUSE",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "How many trucks do we need?",
+   "kicker": "DEPARTMENT EXAMPLE · SITE OPERATIONS",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Which machine needs service next?",
+   "kicker": "DEPARTMENT EXAMPLE · PLANT",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Where are the higher results?",
+   "kicker": "DEPARTMENT EXAMPLE · EXPLORATION AND DRILLING",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Can we spot a problem early?",
+   "kicker": "DEPARTMENT EXAMPLE · QAQC",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Will samples start to pile up?",
+   "kicker": "DEPARTMENT EXAMPLE · LAB",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "When do people need the most help?",
+   "kicker": "DEPARTMENT EXAMPLE · IT",
+   "pts": "",
+   "live": true,
+   "ans": false
+  },
+  {
+   "title": "Build your own workflow",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Pick your build · 1/2",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Pick your build · 2/2",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Build in 5 steps",
+   "kicker": "",
+   "pts": "Define · Run it once · Check · Save + rerun · Share",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Run it, check it, improve it",
+   "kicker": "",
+   "pts": "Run · Count · Compare · Fix the rule · Run again",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "No second batch? Make your own test",
+   "kicker": "CHECKPOINT 2 · 2:30",
+   "pts": "1 · Copy a practice file · 2 · Make 3 mistakes · 3 · Run your Skill",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "If you get stuck",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Clean the ledger and check the budget",
+   "kicker": "GROUP 1 · FINANCE · BUILDS 1–3",
+   "pts": "Today · Attach from 01-finance · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "See every PR and PO in one place",
+   "kicker": "GROUP 2 · PROCUREMENT · BUILD 6",
+   "pts": "Today · Attach from 03-procurement · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Find confusing item codes",
+   "kicker": "GROUP 2 · PURCHASING · BUILD 7",
+   "pts": "Attach from 00-class-files · Check your result · Supplier comparison",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Match diesel approvals to the dispenser",
+   "kicker": "GROUP 2 · SUPPLY CHAIN · BUILD 8",
+   "pts": "Today · Attach from 04-supply-chain · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Check PO, DO and GRN quantities",
+   "kicker": "GROUP 2 · WAREHOUSE · BUILD 9",
+   "pts": "Today · Attach from 05-warehouse · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Shovel feeding, downtime and slides",
+   "kicker": "GROUP 3 · SITE OPERATIONS · BUILDS 10–11",
+   "pts": "Today · Attach from 06-site-ops · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Tomorrow's job list",
+   "kicker": "GROUP 3 · PLANT · BUILD 12",
+   "pts": "Today · Attach from 07-plant · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Track samples and drilling",
+   "kicker": "GROUP 4 · EXPLORATION AND DRILLING · BUILDS 13–14",
+   "pts": "Today · Attach from 08-exploration-drilling · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Compare instruments and lab results",
+   "kicker": "GROUP 4 · QAQC · BUILDS 15–16",
+   "pts": "Today · Attach from 09-qaqc · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Sample log and disposal reviews",
+   "kicker": "GROUP 4 · LAB · BUILD 17",
+   "pts": "Today · Attach from 10-lab · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "First lab layout",
+   "kicker": "GROUP 4 · LAB · BUILD 18",
+   "pts": "Prompt only · Check your result · A person decides",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Attendance cards to a weekly report",
+   "kicker": "GROUP 5 · HR · BUILDS 4–5",
+   "pts": "Today · Start with yesterday's Skill · Then add the weekly report",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "The monthly IT report",
+   "kicker": "GROUP 5 · IT · BUILD 19",
+   "pts": "Today · Attach from 11-it · Check your result",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Map your systems",
+   "kicker": "GROUP 5 · IT · BUILD 20",
+   "pts": "Prompt only · Check your result · A person decides",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Example results",
+   "kicker": "",
+   "pts": "Finish your first version · Compare the numbers · Use one idea",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Example result: finance",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: procurement",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: supply chain",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: warehouse",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: site operations",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: plant",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: exploration and drilling",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: QAQC",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: lab",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Example result: IT",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": true
+  },
+  {
+   "title": "Get your demo ready",
+   "kicker": "CHECKPOINT 3 · 3:00",
+   "pts": "Choose 3 people · Have a backup · Practise once",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Showcase: 8 minutes per group",
+   "kicker": "",
+   "pts": "The task · Live demo · After · Next 30 days",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your next 30 days",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Thank you",
+   "kicker": "",
+   "pts": "",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Spare slides",
+   "kicker": "FOR TRAINERS",
+   "pts": "Only if there's time · How to add one · What's here",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Your first task: a messy Excel",
+   "kicker": "HANDS-ON · 15 MIN · 00-CLASS-FILES",
+   "pts": "1 · Watch · 2 · Do · 3 · Check",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Give it the files a new colleague would need",
+   "kicker": "",
+   "pts": "Your template · Your SOP · A good example · Common mistakes",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Pick one. Type it. Share the link.",
+   "kicker": "",
+   "pts": "3D warehouse · Plant walkthrough · Safety quiz",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "Meeting transcript → minutes → WhatsApp to the PIC",
+   "kicker": "CASE B · 20 MIN · 00-CLASS-FILES",
+   "pts": "01 · Upload the transcript · 02 · Minutes in your format · 03 · One message per person",
+   "live": false,
+   "ans": false
+  },
+  {
+   "title": "What we won't do in 2 days, on purpose",
+   "kicker": "",
+   "pts": "Connect live company systems · Confidential data · Databases and servers · \"AI will do everything\"",
+   "live": false,
+   "ans": false
+  }
+ ],
+ "spare": "118–123",
+ "days": [
+  {
+   "n": 1,
+   "label": "Day 1 · Mon 7 Dec · Learn the tool on real work",
+   "start": "09:00",
+   "end": "17:00",
+   "breaks": [
+    [
+     "10:30",
+     "10:45",
+     "Break"
+    ],
+    [
+     "12:30",
+     "13:30",
+     "Lunch"
+    ],
+    [
+     "15:30",
+     "15:45",
+     "Break",
+     false
+    ]
+   ],
+   "modules": [
+    {
+     "title": "Opening, introductions and your problems",
+     "files": [],
+     "parts": [
+      {
+       "start": "09:00",
+       "end": "09:35",
+       "slides": "1–10",
+       "lead": "qiwei",
+       "learn": [
+        [
+         "Rules and goal",
+         "By 5 pm on Day 2, each person has one working workflow."
+        ],
+        [
+         "Introductions",
+         "Everyone's real work problem goes on the wall. We solve these, not made-up ones."
+        ]
+       ],
+       "what": "Welcome, rules, goal and agenda (6 min). Introduce the team on slides 6–8: Jared, David and the 3 coaches (5 min). Student introductions, 1 minute each (20 min). Write their problems on the flipchart (4 min).",
+       "done": "The problem list is on the wall. Use the introductions as the warm-up. Running late? Do them at the tables."
+      }
+     ]
+    },
+    {
+     "title": "Chapter 1 · Claude basics, then data rules",
+     "files": [
+      {
+       "t": "Which colour is it?",
+       "d": "Live on slide 17. A live class activity."
+      }
+     ],
+     "parts": [
+      {
+       "start": "09:35",
+       "end": "10:15",
+       "slides": "11–15",
+       "lead": "qiwei",
+       "learn": [
+        [
+         "Workspace tour",
+         "Where Chat, Projects, Artifacts, Connectors and Skills are, and what each is for."
+        ],
+        [
+         "Models and permissions",
+         "You approve anything that sends, changes or deletes."
+        ],
+        [
+         "Usage",
+         "Limits are real: one task per chat, and start a new chat for a new task."
+        ],
+        [
+         "3 checks",
+         "Everyone is signed in, with file creation on and the practice files ready."
+        ]
+       ],
+       "what": "Tour the workspace, including Projects and Artifacts (12 min). Models and permissions (8 min). Usage (5 min). Sign in and do the 3 checks (15 min).",
+       "done": "Everyone is signed in, with file creation on. No access? Share a neighbour's screen. Jared's short tutorial can be used here once it's recorded."
+      },
+      {
+       "start": "10:15",
+       "end": "10:30",
+       "slides": "16–19",
+       "lead": "david",
+       "learn": [
+        [
+         "Traffic-light rule",
+         "What you can upload: green, yellow or red."
+        ],
+        [
+         "Quiz",
+         "Apply the rule to real file types before touching any data."
+        ],
+        [
+         "Client rules",
+         "Company policy comes before anything we teach."
+        ]
+       ],
+       "what": "Traffic-light rule (5 min), quick quiz (3 min), answers (3 min), client rules (4 min).",
+       "done": "<b>Fill in slide 19 after 4 Dec.</b> Client rules come first. Don't connect any apps before this."
+      }
+     ]
+    },
+    {
+     "title": "Chapter 2 · Connectors (Gmail, WhatsApp) and Artifacts (mini game)",
+     "files": [
+      {
+       "t": "Gmail summary",
+       "d": "Live on slide 23. Go through my Gmail from the last 24 hours and tell me:\n1. what needs my reply today\n2."
+      },
+      {
+       "t": "WhatsApp daily summary",
+       "d": "Live on slide 24. Read whatsapp-chat-sample.txt. It is made-up practice data.\nSummarise it for my manager:\n- decisions\n- actions: who, what and by when\n- changes we need to know…"
+      },
+      {
+       "t": "AI-Ready-Examples.html",
+       "d": "File: the examples page (backup)"
+      },
+      {
+       "t": "whatsapp-chat-sample.txt",
+       "d": "File: in the student practice files"
+      },
+      {
+       "t": "One-prompt mini game",
+       "d": "Live on slide 26. Make a small game I can play here. I move a mine cart left and right to catch falling ore."
+      },
+      {
+       "t": "AI-Ready-Chapter-3-Demos.html",
+       "d": "File: the examples page (backup)"
+      }
+     ],
+     "parts": [
+      {
+       "start": "10:45",
+       "end": "11:05",
+       "slides": "20–24",
+       "lead": "qiwei",
+       "learn": [
+        [
+         "Which apps connect",
+         "Gmail, Drive, Calendar and Microsoft 365 connect directly. WhatsApp doesn't."
+        ],
+        [
+         "Gmail demo",
+         "A connector lets Claude read your inbox and draft replies. You still decide what gets sent."
+        ],
+        [
+         "WhatsApp demo",
+         "No connector? Export the chat and upload it. Same summary, and TO CONFIRM instead of guessing."
+        ]
+       ],
+       "what": "Which apps connect, and why WhatsApp doesn't (3 min). Gmail demo with a test account (10 min). WhatsApp demo with whatsapp-chat-sample.txt (7 min). Both are trainer demos.",
+       "done": "Use the results in <b>AI-Ready-Examples.html</b> as a backup. <b>The Gmail test account hasn't been made.</b> Set send, reply and forward to Always ask. If you can't, don't use Auto mode or schedule it."
+      },
+      {
+       "start": "11:05",
+       "end": "11:30",
+       "slides": "25–28",
+       "lead": "qiwei",
+       "learn": [
+        [
+         "What an Artifact is",
+         "Claude can build things you click, not just text."
+        ],
+        [
+         "Mini game",
+         "One prompt gives you a working tool."
+        ],
+        [
+         "Make it better",
+         "Improve it by asking for one change at a time."
+        ],
+        [
+         "Share",
+         "Send it as a link, with made-up data only."
+        ]
+       ],
+       "what": "What an Artifact is (2 min). Show the game and prompt (2 min). Students make it, change one thing and play (16 min). Show 2 games (5 min). Use the Share slide only if there's time.",
+       "done": "Each student or pair has a working game. If it doesn't work, use the game in <b>AI-Ready-Examples.html</b>. The 3D demos are still in v3: AI-Ready-Chapter-3-Demos.html."
+      }
+     ]
+    },
+    {
+     "title": "Chapter 3 · Make Claude understand your job",
+     "files": [
+      {
+       "t": "How an agent does a job",
+       "d": "Live on slide 31. A live class activity."
+      }
+     ],
+     "parts": [
+      {
+       "start": "11:30",
+       "end": "11:45",
+       "slides": "29–31",
+       "lead": "david_tbc",
+       "learn": [
+        [
+         "Chatbot vs agent",
+         "Same question: a chatbot with nothing connected asks you to paste. An agent connected to Gmail does the work. Connect first."
+        ],
+        [
+         "Agent job, live",
+         "When it's wrong, add the rule it missed. Rules are what make it reliable."
+        ]
+       ],
+       "what": "Chatbot vs agent: the same question asked both ways. Only the connected agent can do the work (7 min). Run the agent job live: it guesses, you add the rule, it passes (8 min).",
+       "done": "Students see why saved rules matter. That is the point of this chapter."
+      },
+      {
+       "start": "11:45",
+       "end": "12:30",
+       "slides": "32–36",
+       "lead": "david",
+       "learn": [
+        [
+         "Project = handbook",
+         "Write how you work once, instead of explaining it every chat."
+        ],
+        [
+         "Interview",
+         "Claude asks, you answer. You don't need to know how to write prompts."
+        ],
+        [
+         "Inside vs outside test",
+         "Proof: inside the Project it follows your rules without being told."
+        ]
+       ],
+       "what": "What a Project is (3 min). Set one up (5 min). Claude asks 8 questions, then students save the instructions and add one made-up example file (20 min). <b>Then say:</b> “Paste it into Set project instructions. Now let's prove it worked.” Run the test prompt in a normal chat, then inside your Project, on the projector. <b>Say:</b> “See? It used my format and my rules, and I didn't explain anything. Now you do it. Find one rule it missed, add it, and run it again. That's your checkpoint.” Test the same question inside and outside the Project, and add one missing rule (12 min). Checkpoint (5 min).",
+       "done": "<b>Checkpoint, 12:30:</b> every student has a Project with saved instructions, one example file and a passed test. Running late? Ask only 5 questions. <b>Where the MD file setup goes is still to confirm.</b>"
+      }
+     ]
+    },
+    {
+     "title": "Chapter 4 · Cards → Excel → dashboard",
+     "files": [
+      {
+       "t": "Attendance cards",
+       "d": "Live on slide 39. Read the 4 made-up attendance cards: demo-card-1.jpg to demo-card-4.jpg.\nMake one Excel row per card: name, time in, time out and card number.\nIf you can't read…"
+      },
+      {
+       "t": "00-class-files",
+       "d": "File: in the student practice files"
+      },
+      {
+       "t": "demo-cards",
+       "d": "File: in the student practice files"
+      }
+     ],
+     "parts": [
+      {
+       "start": "13:30",
+       "end": "13:50",
+       "slides": "37–44",
+       "lead": "tbc",
+       "learn": [
+        [
+         "Human vs Claude duel",
+         "A volunteer types 4 cards by hand while Claude reads them. Count errors on both sides: the stained card trips everyone."
+        ],
+        [
+         "Trick Claude leaderboard",
+         "Tables score +2 when Claude guesses wrong silently. Claude scores +1 for every TO CONFIRM."
+        ],
+        [
+         "Can't read it?",
+         "Write TO CONFIRM. Never guess."
+        ],
+        [
+         "Two steps",
+         "Read first, then calculate and show."
+        ],
+        [
+         "Is it right?",
+         "Check the counts: cards in = rows out."
+        ]
+       ],
+       "what": "<b>Human vs Claude duel</b> on the 4 demo cards (00-class-files › demo-cards): a volunteer types them into Excel while Claude reads them on the projector, big timer on screen, then count errors on both sides (7 min). <b>Trick Claude, with a leaderboard</b>: each table writes one tricky card, swaps and snaps it. +2 to the table if Claude guesses wrong without flagging it, +1 to Claude for every TO CONFIRM. Scores on the flipchart (8 min). The prompts and checks, as “how you never lose the duel” (5 min).",
+       "done": "The class knows what TO CONFIRM means and has seen a human make mistakes too. The stained card shows 1 of batch 1's 2 answers."
+      },
+      {
+       "start": "13:50",
+       "end": "14:20",
+       "slides": "45",
+       "lead": "tbc",
+       "learn": [
+        [
+         "The race",
+         "Do the whole case on 12 cards. Right counts beat speed."
+        ],
+        [
+         "Plot twist",
+         "The rules change mid-job. Whoever re-runs with the new rule wins, and that's why Chapter 5 saves rules as a Skill."
+        ],
+        [
+         "Dashboard vote",
+         "The best dashboard is the one a manager would use, not the prettiest."
+        ]
+       ],
+       "what": "Step 1 and check (12 min). <b>Plot twist at minute 12:</b> the trainer, as the HR manager, announces “New rule from today: anyone in after 08:30 is late. Update your dashboard.” Step 2 and the dashboard, with the new rule (13 min). <b>Dashboard vote</b>: each table shows theirs for 20 seconds and the room votes on which one a manager would actually use (5 min).",
+       "done": "12 cards, 12 rows and 2 TO CONFIRM, and the late count uses the 08:30 rule. A table with the wrong count can't win the vote. Photos not working? Use the answer Excel and start from Step 2. <b>New: needs a plot-twist slide and updated “You should get” numbers. Not in the deck yet.</b>"
+      },
+      {
+       "start": "14:20",
+       "end": "14:30",
+       "slides": "46",
+       "lead": "tbc",
+       "learn": [
+        [
+         "Who signs off?",
+         "A person decides what happens to unclear rows. Claude doesn't approve."
+        ]
+       ],
+       "what": "<b>Role-play:</b> the trainer plays the payroll manager and puts one table on the spot: “Do I pay these 2 TO CONFIRM rows or not? Convince me.” Then ask the room who approves each row, and why.",
+       "done": "Siti's 08:40 is late under the new rule. Keep those hours out of the total until a person confirms them. Don't show slide 58 yet: it has batch 2's answer."
+      }
+     ]
+    },
+    {
+     "title": "Chapter 5 · Skills (break 3:30 – 3:45)",
+     "files": [
+      {
+       "t": "Instagram Skill",
+       "d": "Live on slide 55. I want to create a Skill for Instagram carousels. Ask me what you need to know.\nEach post needs 5 slides with no more than 12 words each, a caption of up to 40 words,…"
+      },
+      {
+       "t": "AI-Ready-Examples.html",
+       "d": "File: the examples page (backup)"
+      }
+     ],
+     "parts": [
+      {
+       "start": "14:30",
+       "end": "15:30",
+       "slides": "47–56",
+       "lead": "tbc",
+       "learn": [
+        [
+         "Prompt vs Skill",
+         "A prompt is one instruction. A Skill is the saved SOP."
+        ],
+        [
+         "Chef example",
+         "Break down how an expert does the job, step by step."
+        ],
+        [
+         "Skills you can add",
+         "Official Skills for a website, a poster, Excel and PowerPoint, uploaded in one step."
+        ],
+        [
+         "GitHub check",
+         "6 checks before you trust a Skill someone else wrote."
+        ],
+        [
+         "Instagram demo",
+         "Make a Skill by letting Claude interview you."
+        ],
+        [
+         "Your attendance Skill",
+         "Turn this morning's steps into a Skill you can reuse."
+        ]
+       ],
+       "what": "SOP, chef example, four parts and Skill file (12 min). Skills you can add today: upload frontend-design and make a Safety Week website live (8 min). Found one on GitHub? 6 checks, then check prompt-master live (10 min). Instagram Skill demo (10 min). Students make their attendance Skill (20 min).",
+       "done": "Everyone has saved a Skill. If the demo doesn't work, use the Instagram example in <b>AI-Ready-Examples.html</b>. Can't save a Skill? Use the file as instructions in a new chat. <b>We wrote this Instagram prompt. Swap in Jared's if Jared sends it.</b>"
+      },
+      {
+       "start": "15:45",
+       "end": "16:40",
+       "slides": "57–59",
+       "lead": "tbc",
+       "learn": [
+        [
+         "Test on batch 2",
+         "A Skill must work on new data, in a new chat, without you explaining."
+        ],
+        [
+         "Fix one rule",
+         "This is how a Skill gets better over time."
+        ]
+       ],
+       "what": "Test batch 2 in a new chat (20 min). Compare results (5 min). Fix one rule and test again (20 min). Pairs share what changed (10 min).",
+       "done": "12 cards, 12 rows and 1 TO CONFIRM. Each student can explain one rule they improved."
+      }
+     ]
+    },
+    {
+     "title": "Write down your workflow",
+     "files": [],
+     "parts": [
+      {
+       "start": "16:40",
+       "end": "17:00",
+       "slides": "60",
+       "lead": "qiwei",
+       "learn": [
+        [
+         "Workflow on paper",
+         "Plan tomorrow's build: input, steps, output and who checks it."
+        ]
+       ],
+       "what": "Each person writes their workflow on paper. Coaches check every plan.",
+       "done": "Practice files must use made-up data."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Day 2 · Tue 8 Dec · Build your own",
+   "start": "09:00",
+   "end": "17:00",
+   "breaks": [
+    [
+     "10:30",
+     "10:45",
+     "Break"
+    ],
+    [
+     "12:30",
+     "13:30",
+     "Lunch"
+    ],
+    [
+     "15:00",
+     "15:15",
+     "Break"
+    ]
+   ],
+   "modules": [
+    {
+     "title": "Recap quiz and groups",
+     "files": [
+      {
+       "t": "Recap: live team quiz",
+       "d": "Live on slide 61. Make a quiz to show on the big screen for 5 groups. Include 10 questions about what we learned, with 4 choices each."
+      }
+     ],
+     "parts": [
+      {
+       "start": "09:00",
+       "end": "09:20",
+       "slides": "61–62",
+       "lead": "qiwei",
+       "learn": [
+        [
+         "Recap quiz",
+         "Remember Day 1's rules as a team."
+        ],
+        [
+         "Groups",
+         "Everyone knows their group, coach and plan."
+        ]
+       ],
+       "what": "Seat everyone in their 5 groups. Play the 10-question quiz on slide 61. Press E to make it bigger (12 min). Don't leave the slide, or the scores will go back to zero. Show the groups and check their plans (8 min).",
+       "done": "No phones or accounts needed: groups hold up A, B, C or D. Give each group 4 letter cards. Running late? Stop after 5 questions, so the final winner screen won't show."
+      }
+     ]
+    },
+    {
+     "title": "Chapter 6 · Bring in your data",
+     "files": [],
+     "parts": [
+      {
+       "start": "09:20",
+       "end": "09:50",
+       "slides": "63–69",
+       "lead": "david",
+       "learn": [
+        [
+         "3 ways to bring in data",
+         "Upload a file, use a connector, or export from your system."
+        ],
+        [
+         "Which way in? game",
+         "Groups match 6 real data sources to the right way in."
+        ],
+        [
+         "Connect safely",
+         "Check permissions, set Always ask, and disconnect when finished."
+        ],
+        [
+         "Now vs later",
+         "What works in class, and what needs IT."
+        ]
+       ],
+       "what": "Three ways to bring in data, then the hold-up-your-card game (10 min). Show how to connect an app safely with a test account (10 min). What works now, and what comes later (10 min).",
+       "done": "Students know what to use in class. Don't promise live connections."
+      }
+     ]
+    },
+    {
+     "title": "Examples for every department",
+     "files": [
+      {
+       "t": "Will we have enough cash?",
+       "d": "Live on slide 71. Make a 6-month cash planner with made-up numbers. Add sliders for tonnes sold, price per tonne and diesel price."
+      },
+      {
+       "t": "Can we still cover every shift?",
+       "d": "Live on slide 72. Make a weekly shift plan for 8 made-up people. We need 5 people each day."
+      },
+      {
+       "t": "What if every delivery is late?",
+       "d": "Live on slide 73. Make a timeline for 6 made-up orders. Show the order day, delivery day and day each item is needed."
+      },
+      {
+       "t": "Which site needs diesel first?",
+       "d": "Live on slide 74. Make a diesel planner for 6 made-up sites. Show how full each tank is and how many days of diesel are left."
+      },
+      {
+       "t": "What's the shortest way to collect these items?",
+       "d": "Live on slide 75. Make a warehouse floor with 30 bays, in 6 columns and 5 rows. Let me choose up to 7 bays."
+      },
+      {
+       "t": "How many trucks do we need?",
+       "d": "Live on slide 76. Make a truck planner with made-up numbers. Use one loader, 4 minutes to load each truck, and 30 tonnes per trip."
+      },
+      {
+       "t": "Which machine needs service next?",
+       "d": "Live on slide 77. Make a service planner for 8 made-up machines. Use the hours since the last service, the service limit and the hours run each day."
+      },
+      {
+       "t": "Where are the higher results?",
+       "d": "Live on slide 78. Draw 5 made-up drill holes side by side, with a result for every 10 metres. Add a slider to show results at or above a level I choose."
+      },
+      {
+       "t": "Can we spot a problem early?",
+       "d": "Live on slide 79. Make a chart of 28 made-up checks of the same test sample. The target is 2.50."
+      },
+      {
+       "t": "Will samples start to pile up?",
+       "d": "Live on slide 80. Make a 10-day lab planner. Start with 40 made-up samples waiting."
+      },
+      {
+       "t": "When do people need the most help?",
+       "d": "Live on slide 81. Make a chart of made-up IT requests by weekday and hour. Use darker boxes for more requests, and show the number in each box."
+      },
+      {
+       "t": "AI-Ready-Examples.html",
+       "d": "File: the examples page (backup)"
+      }
+     ],
+     "parts": [
+      {
+       "start": "09:50",
+       "end": "10:30",
+       "slides": "70–81",
+       "lead": "david",
+       "learn": [
+        [
+         "Department examples",
+         "See what's possible for each team."
+        ],
+        [
+         "Pick an idea",
+         "Choose one that uses data you really have."
+        ]
+       ],
+       "what": "Introduction (2 min). Show 11 department examples live on the slides, or in <b>AI-Ready-Examples.html</b>, about 3 minutes each (33 min). Let people choose an idea (5 min).",
+       "done": "These examples don't include any exercise answers. Running late? Show one for each of the 5 groups. Use the PDF as a backup."
+      }
+     ]
+    },
+    {
+     "title": "Chapter 7 · Choose a project, then make a first version from 11:30",
+     "files": [],
+     "parts": [
+      {
+       "start": "10:45",
+       "end": "11:30",
+       "slides": "82–88",
+       "lead": "david_coaches",
+       "learn": [
+        [
+         "Plan the build",
+         "Decide the input, output and who checks it."
+        ],
+        [
+         "5 steps and when stuck",
+         "A repeatable way to build, and what to do when it breaks."
+        ]
+       ],
+       "what": "Groups talk about their workflows (20 min). Choose one project (10 min). Explain the steps, checks and what to do if stuck (15 min).",
+       "done": "Each group has an input, an output and someone to check the result."
+      },
+      {
+       "start": "11:30",
+       "end": "12:30",
+       "slides": "89–102",
+       "lead": "coaches_both",
+       "learn": [
+        [
+         "First version",
+         "Each group builds on its own practice files. Coaches guide but don't type."
+        ]
+       ],
+       "what": "Each group opens only its own slides and makes a first version, with help. Coaches don't type for students.",
+       "done": "<b>Checkpoint 1, 12:30:</b> the first version works. This comes before lunch, so groups get 150 minutes to build and prepare instead of 90."
+      }
+     ]
+    },
+    {
+     "title": "Build on your own, test and prepare your demo",
+     "files": [],
+     "parts": [
+      {
+       "start": "13:30",
+       "end": "13:45",
+       "slides": "103–113",
+       "lead": "coaches",
+       "learn": [
+        [
+         "Compare with the example",
+         "Check the numbers, not how it looks."
+        ]
+       ],
+       "what": "Groups with a practice pack open only their own example result and compare numbers. HR uses slide 58. Other groups keep building.",
+       "done": "The numbers match, or the group can explain why not."
+      },
+      {
+       "start": "13:45",
+       "end": "14:30",
+       "slides": "86, 87",
+       "lead": "both_coaches",
+       "learn": [
+        [
+         "Test on new data",
+         "Add 3 mistakes on purpose, and check your rules catch them."
+        ]
+       ],
+       "what": "Groups work on their own while trainers walk around. They fix the rules, save the Skill, then test it on new data. HR makes 3 new cards. Other groups add 3 mistakes to a copy of their file.",
+       "done": "<b>Checkpoint 2, 2:30:</b> the test passes. Write down the 3 mistakes before running it.",
+       "again": "86, 87"
+      },
+      {
+       "start": "14:30",
+       "end": "15:00",
+       "slides": "114",
+       "lead": "both_coaches",
+       "learn": [
+        [
+         "Demo ready",
+         "Explain the workflow, the check and the result in 8 minutes."
+        ]
+       ],
+       "what": "Fill in the script, choose 3 speakers, save a backup file and practise once.",
+       "done": "<b>Checkpoint 3, 3:00:</b> the demo is ready and takes no more than 8 minutes."
+      }
+     ]
+    },
+    {
+     "title": "Showcase: every group shows its work",
+     "files": [],
+     "parts": [
+      {
+       "start": "15:15",
+       "end": "16:30",
+       "slides": "115",
+       "lead": "both",
+       "learn": [
+        [
+         "Showcase",
+         "Each group shows a real workflow and gets feedback."
+        ]
+       ],
+       "what": "5 groups × 15 min: 2 min setup, 8 min demo and 5 min feedback.",
+       "done": "75 minutes exactly, with no spare time. Running late? Cut feedback to 3 minutes."
+      }
+     ]
+    },
+    {
+     "title": "Your 30-day plan, Q&A and closing",
+     "files": [],
+     "parts": [
+      {
+       "start": "16:30",
+       "end": "17:00",
+       "slides": "116–117",
+       "lead": "qiwei",
+       "learn": [
+        [
+         "30-day plan",
+         "One action each for Week 1, and someone who owns the next step."
+        ]
+       ],
+       "what": "Each person writes one action for Week 1. Then Q&amp;A and closing.",
+       "done": "Every group has named someone to own the next step."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
