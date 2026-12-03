@@ -1270,8 +1270,28 @@
      "title": "Chapter 5 · Skills (break 3:30 – 3:45)",
      "files": [
       {
+       "t": "frontend-design",
+       "d": "Official Skill (anthropics/skills): the company website demo"
+      },
+      {
+       "t": "slack-gif-creator · algorithmic-art · canvas-design · theme-factory",
+       "d": "Official Skills: the fun round"
+      },
+      {
+       "t": "xlsx · pdf · pptx",
+       "d": "Official Skills: the work round"
+      },
+      {
+       "t": "variance-commentary",
+       "d": "anthropics/financial-services › month-end-closer: budget vs actual comments"
+      },
+      {
+       "t": "SUMA logo + sample invoice PDF + budget sheet",
+       "d": "To prepare: made-up data only"
+      },
+      {
        "t": "Instagram Skill",
-       "d": "Live on slide 55. I want to create a Skill for Instagram carousels. Ask me what you need to know.\nEach post needs 5 slides with no more than 12 words each, a caption of up to 40 words,…"
+       "d": "Live demo: make a Skill by letting Claude interview you"
       },
       {
        "t": "AI-Ready-Examples.html",
@@ -1287,31 +1307,31 @@
        "learn": [
         [
          "Prompt vs Skill",
-         "A prompt is one instruction. A Skill is the saved SOP."
+         "A prompt is one instruction. A Skill is the saved SOP: how an expert does the job, step by step."
         ],
         [
-         "Chef example",
-         "Break down how an expert does the job, step by step."
+         "Wow: our website in 10 min",
+         "With the frontend-design Skill, one prompt and the logo become a full company website, live on everyone's phone."
         ],
         [
-         "Skills you can add",
-         "Official Skills for a website, a poster, Excel and PowerPoint, uploaded in one step."
+         "Fun Skills round",
+         "GIF maker, generative art, poster designer, theme switcher: Skills change what Claude can make, not just what it says."
+        ],
+        [
+         "Work Skills round",
+         "Excel, PDF, PowerPoint and finance Skills do the office jobs people actually spend hours on."
         ],
         [
          "GitHub check",
-         "6 checks before you trust a Skill someone else wrote."
-        ],
-        [
-         "Instagram demo",
-         "Make a Skill by letting Claude interview you."
+         "3 quick checks before you trust a Skill someone else wrote."
         ],
         [
          "Your attendance Skill",
-         "Turn this morning's steps into a Skill you can reuse."
+         "Let Claude interview you, then save this morning's steps as your own Skill."
         ]
        ],
-       "what": "SOP, chef example, four parts and Skill file (12 min). Skills you can add today: upload frontend-design and make a Safety Week website live (8 min). Found one on GitHub? 6 checks, then check prompt-master live (10 min). Instagram Skill demo (10 min). Students make their attendance Skill (20 min).",
-       "done": "Everyone has saved a Skill. If the demo doesn't work, use the Instagram example in <b>AI-Ready-Examples.html</b>. Can't save a Skill? Use the file as instructions in a new chat. <b>We wrote this Instagram prompt. Swap in Jared's if Jared sends it.</b>"
+       "what": "Prompt vs Skill, the chef example and what's in a Skill file (8 min). <b>Wow demo: build the college's website (10 min).</b> Turn on frontend-design. Upload the SUMA logo and say: “Build a one-page website for SUMA College: hero, programmes, why study here, a student-life gallery, and a contact section. Use the colours from the logo. Make it look like a top agency built it.” Publish it as an Artifact, put the link up as a QR code, and the room opens it on their phones. Then: “Now make a Chinese version” (1 more min). <b>Fun Skills lightning round, 90 seconds each (7 min):</b> slack-gif-creator: “an animated GIF of our mascot waving: Happy Friday!”. algorithmic-art: “generative art from the word SUMA, flowing particles in our colours”. canvas-design: “a Safety Week poster”. theme-factory: restyle the website in 3 themes at once. Let the room shout which one to run next. <b>Work Skills round (12 min):</b> xlsx: the messy attendance export becomes a clean workbook with formulas, a pivot and a chart. pdf: pull the table out of a supplier invoice PDF into Excel, then merge 3 PDFs into one. pptx: turn this morning's dashboard into a 5-slide management deck. Finance (Anthropic's financial-services repo, month-end-closer): variance-commentary, so budget vs actual by department comes back with the comments a manager would write. Ask each department: “Which of these would save you an hour this week?” Found a Skill on GitHub? 3 checks: who made it, read SKILL.md, any code or keys (3 min). Instagram Skill made by interview, fast (5 min). Students make their attendance Skill (15 min).",
+       "done": "Everyone has saved a Skill, and every department has named one work Skill it wants. <b>Before class:</b> turn on the Anthropic example Skills on the class account (Settings › Capabilities) and check that frontend-design, slack-gif-creator, algorithmic-art, canvas-design, theme-factory, xlsx, pdf and pptx all appear. Upload variance-commentary from github.com/anthropics/financial-services as a zip. Rehearse every demo once, and save each result as a backup: a demo that fails live gets the backup, not a retry. Use made-up budget figures and a sample invoice, never real ones. <b>New: needs slides for the website demo, the fun round and the work round. They aren't in the deck yet.</b> Can't save a Skill? Use the file as instructions in a new chat."
       },
       {
        "start": "15:45",
